@@ -11,6 +11,9 @@ from qtoggleserver.utils.misc import to_underscore_case
 
 
 class MELCloud(PolledPeripheral):
+    DISPLAY_NAME = "MELCloud"
+    DESCRIPTION = "Controls Mitsubishi Electric air conditioners through the MELCloud service."
+
     TRIGGER_UPDATE_AFTER_POLL = True
     POLL_AFTER_WRITE = True
 
