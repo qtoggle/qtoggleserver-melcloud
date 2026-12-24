@@ -17,6 +17,17 @@ class MELCloud(PolledPeripheral):
     TRIGGER_UPDATE_AFTER_POLL = True
     POLL_AFTER_WRITE = True
 
+    PARAMS = {
+        "username": {"display_name": "Username", "min": 1, "group": "Account", "order": 10},
+        "password": {"display_name": "Password", "sensitive": True, "group": "Account", "order": 20},
+        "device_names": {
+            "display_name": "Devices",
+            "description": "The names of the devices to use. By default, all devices of the account are used.",
+            "group": "Account",
+            "order": 30,
+        },
+    }
+
     logger = logging.getLogger(__name__)
 
     def __init__(
