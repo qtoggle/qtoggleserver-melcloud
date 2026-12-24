@@ -11,27 +11,11 @@ Currently only air-to-air units (A/C) are supported.
 
 ## Install
 
-Install using pip:
-
-    pip install qtoggleserver-melcloud
+Install the `qtoggleserver-melcloud` package as shown in
+[Add-ons](https://github.com/qtoggle/qtoggleserver/wiki/Add-ons#installation), then restart qToggleServer.
 
 
 ## Usage
 
-##### `qtoggleserver.conf:`
-``` ini
-...
-peripherals = [
-    ...
-    {
-        driver = "qtoggleserver.melcloud.MELCloud"
-        name = "mymelcloud"                # a name of your choice
-        username = "username"
-        password = "password"
-        # optionally select only specific devices by name
-        device_names = ["First Device Name", ...]
-    }
-    ...
-]
-...
-```
+In qToggleServer, open _Peripherals_, choose _Add Peripheral_ and pick _MELCloud_ as the driver. The form describes
+each field. See [Peripheral Drivers](https://github.com/qtoggle/qtoggleserver/wiki/Peripheral-Drivers) for more.
