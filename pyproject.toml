@@ -13,6 +13,9 @@ dependencies = [
     "python-melcloud"
 ]
 
+[project.entry-points."qtoggleserver.peripherals"]
+melcloud = "qtoggleserver.melcloud:MELCloud"
+
 [dependency-groups]
 dev = [
     "pre-commit",
