@@ -68,7 +68,7 @@ class DevicePowerPort(MELCloudDevicePort):
             "type": "string",
             "modifiable": False,
             "group": "MELCloud",
-            "order": 150,
+            "order": 700,
         },
         "serial": {
             "display_name": "Serial Number",
@@ -76,7 +76,7 @@ class DevicePowerPort(MELCloudDevicePort):
             "type": "string",
             "modifiable": False,
             "group": "MELCloud",
-            "order": 160,
+            "order": 710,
         },
         "cloud_last_seen": {
             "display_name": "Cloud Last Seen",
@@ -85,7 +85,7 @@ class DevicePowerPort(MELCloudDevicePort):
             "modifiable": False,
             "_get_transform": lambda v: v.strftime(DATETIME_FORMAT) if v else None,
             "group": "MELCloud",
-            "order": 170,
+            "order": 720,
         },
         "wifi_signal": {
             "display_name": "Wi-Fi Signal",
@@ -94,7 +94,7 @@ class DevicePowerPort(MELCloudDevicePort):
             "unit": "dBm",
             "modifiable": False,
             "group": "MELCloud",
-            "order": 180,
+            "order": 730,
         },
     }
 
